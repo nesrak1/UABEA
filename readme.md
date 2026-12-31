@@ -33,7 +33,7 @@ Many games are also now using addressables. You can tell if the bundle you're op
   - [AssetRipper.TextureDecoder](https://github.com/AssetRipper/TextureDecoder) (MIT license)
 - [ISPC Texture Compressor](https://github.com/GameTechDev/ISPCTextureCompressor) (MIT license)
 - [Unity crnlib](https://github.com/Unity-Technologies/crunch/tree/unity) (zlib license)
-- [PVRTexLib](https://developer.imaginationtech.com/pvrtextool) (PVRTexTool license)
+- [PVRTexLib](https://developer.imaginationtech.com/solutions/pvrtextool/) (PVRTexTool license)
 - [ImageSharp](https://github.com/SixLabors/ImageSharp) (Apache License 2.0)
 - [Fsb5Sharp](https://github.com/SamboyCoding/Fmod5Sharp) (MIT license)
 - [Font Awesome](https://fontawesome.com) (CC BY 4.0 license)
